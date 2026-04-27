@@ -1,0 +1,15 @@
+C:\Users\reyna\OneDrive\Desktop\novaat\riellynovaat\riellynovaat\riellynovaat\bin\Debug\net10.0\riellynovaat.exe
+C:\Users\reyna\OneDrive\Desktop\novaat\riellynovaat\riellynovaat\riellynovaat\bin\Debug\net10.0\riellynovaat.deps.json
+C:\Users\reyna\OneDrive\Desktop\novaat\riellynovaat\riellynovaat\riellynovaat\bin\Debug\net10.0\riellynovaat.runtimeconfig.json
+C:\Users\reyna\OneDrive\Desktop\novaat\riellynovaat\riellynovaat\riellynovaat\bin\Debug\net10.0\riellynovaat.dll
+C:\Users\reyna\OneDrive\Desktop\novaat\riellynovaat\riellynovaat\riellynovaat\bin\Debug\net10.0\riellynovaat.pdb
+C:\Users\reyna\OneDrive\Desktop\novaat\riellynovaat\riellynovaat\riellynovaat\obj\Debug\net10.0\riellynovaat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\reyna\OneDrive\Desktop\novaat\riellynovaat\riellynovaat\riellynovaat\obj\Debug\net10.0\riellynovaat.AssemblyInfoInputs.cache
+C:\Users\reyna\OneDrive\Desktop\novaat\riellynovaat\riellynovaat\riellynovaat\obj\Debug\net10.0\riellynovaat.AssemblyInfo.cs
+C:\Users\reyna\OneDrive\Desktop\novaat\riellynovaat\riellynovaat\riellynovaat\obj\Debug\net10.0\riellynovaat.csproj.CoreCompileInputs.cache
+C:\Users\reyna\OneDrive\Desktop\novaat\riellynovaat\riellynovaat\riellynovaat\obj\Debug\net10.0\riellynovaat.sourcelink.json
+C:\Users\reyna\OneDrive\Desktop\novaat\riellynovaat\riellynovaat\riellynovaat\obj\Debug\net10.0\riellynovaat.dll
+C:\Users\reyna\OneDrive\Desktop\novaat\riellynovaat\riellynovaat\riellynovaat\obj\Debug\net10.0\refint\riellynovaat.dll
+C:\Users\reyna\OneDrive\Desktop\novaat\riellynovaat\riellynovaat\riellynovaat\obj\Debug\net10.0\riellynovaat.pdb
+C:\Users\reyna\OneDrive\Desktop\novaat\riellynovaat\riellynovaat\riellynovaat\obj\Debug\net10.0\riellynovaat.genruntimeconfig.cache
+C:\Users\reyna\OneDrive\Desktop\novaat\riellynovaat\riellynovaat\riellynovaat\obj\Debug\net10.0\ref\riellynovaat.dll
